@@ -1,11 +1,14 @@
 
 
+# Mercredi 31/03/2021 
+Discussion avec M. Ballier:
+- une fonction de recuperation du csv originel est necessaire pour faire une evaluation colonne par colonne
+- consignes pour debuter la redaction / pistes à explorer pour aller plus loin (a mettre dans le rapport) 
 
 # Dimanche 27 et lundi 28 /03/2021 
 - tests des bibliothèques python pour le fuzzy matching (fuzzywuzzy et fuzzy-match)
 - étude de l'article systran sur le fuzzymatching + premieres tentatives de compilation du projet (c++)
 - tests CDER
-- discussion avec M. Ballier ==> une fonction de recuperation du csv originel est necessaire pour faire une evaluation colonne par colonne + consignes pour debuter la redaction / pistes à explorer pour aller plus loin (a mettre dans le rapport) 
 
 
 # Vendredi 19/03/21:
