@@ -106,17 +106,17 @@ python ../metric_score.py -t ./trans1.txt -r ./ref1.txt ./ref2.txt ./ref3.txt -n
 
 
 # Vendredi 05/02/2021 11:55
-Présentation du sujet par M Ballier
-Désignation chef d’équipe (paul)
-Création salon discord
-Création d’un google doc
-Création d’un diagramme de gantt (incomplet pour l’instant):
+- Présentation du sujet par M Ballier
+- Désignation chef d’équipe (paul)
+- Création salon discord
+- Création d’un google doc
+- réation d’un diagramme de gantt (incomplet pour l’instant):
 https://www.canva.com/design/DAEVQrH78_8/share/preview?token=T6s0yNkoOKWcJCaEMnRBFA&role=EDITOR&utm_content=DAEVQrH78_8&utm_campaign=designshare&utm_medium=link&utm_source=sharebutton
-Discussion sur la compréhension du sujet et des objectifs
-Répartition des recherches à effectuer sur les éléments du livrable
-Répartition des docs/articles à lire ⇒ 2 personnes pour deux articles + 2 articles pour tout le monde
+- Discussion sur la compréhension du sujet et des objectifs
+- Répartition des recherches à effectuer sur les éléments du livrable
+- Répartition des docs/articles à lire ⇒ 2 personnes pour deux articles + 2 articles pour tout le monde
 
 ### à faire pour vendredi 12/02/2021
-diagramme de Gantt
-lire les document + faire des recherches 
-réunir nos tests de score bleu pour produire une première implémentation fonctionnelle (pdf to txt ?)
+- diagramme de Gantt
+- lire les document + faire des recherches 
+- réunir nos tests de score bleu pour produire une première implémentation fonctionnelle (pdf to txt ?)
