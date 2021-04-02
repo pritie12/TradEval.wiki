@@ -28,7 +28,7 @@ Paul- Compilation du projet Systran:
 
 (d'apres https://gist.github.com/Cartexius/4c437c084d6e388288201aadf9c8cdd5)
 
-- Il faut modifier le fichier CMakeLists.txt à la racine de fuzzy-match-master:
+- Suite à l'échange que nous avons eu sur https://stackoverflow.com/questions/66917612/how-to-provide-custom-librairy-locations-with-cmake-variables-compiling-systran?noredirect=1#comment118298287_66917612 , il faut modifier le fichier CMakeLists.txt à la racine de fuzzy-match-master:
 ==> remplacer la ligne: 
 `find_library(OPENNMT_TOKENIZER_LIB OpenNMTTokenizer REQUIRED HINTS ${OPENNMT_TOKENIZER_ROOT}/lib)`
 par:
