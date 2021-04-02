@@ -1,4 +1,45 @@
+# Mercredi 02/04/2021 
+Répartition des tâches:
+- Paul ==> Fuzzymatch de systran
+- Pritie ==> cder
+- Yasmine: per
+- Huiting ==> recuperation csv global
 
+Paul- Compilation du projet Systran:
+- INSTALLER OpenNMT/Tokenizer: 
+ installer ICU: `sudo apt-get install -y icu-devtools`
+`git clone https://github.com/OpenNMT/Tokenizer` puis suivre instruction dans la section Compiling de https://github.com/OpenNMT/Tokenizer 
+**et faire un** `make install`
+- INSTALLER Boost: `sudo apt-get install libboost-all-dev`
+- INSTALLER GoogleTest (pour les tests juste): 
+`sudo apt-get install libgtest-dev`
+`cd /usr/src/googletest/googletest`
+`sudo mkdir build`
+`cd build`
+`sudo cmake ..`
+`sudo make`
+`sudo cp libgtest* /usr/lib/`
+`cd ..`
+`sudo rm -rf build`
+
+`sudo mkdir /usr/local/lib/googletest`
+`sudo ln -s /usr/lib/libgtest.a /usr/local/lib/googletest/libgtest.a`
+`sudo ln -s /usr/lib/libgtest_main.a /usr/local/lib/googletest/libgtest_main.a`
+
+(d'apres https://gist.github.com/Cartexius/4c437c084d6e388288201aadf9c8cdd5)
+
+- Il faut modifier le fichier CMakeLists.txt à la racine de fuzzy-match-master:
+==> remplacer la ligne: 
+`find_library(OPENNMT_TOKENIZER_LIB OpenNMTTokenizer REQUIRED HINTS ${OPENNMT_TOKENIZER_ROOT}/lib)`
+par:
+`find_library(OPENNMT_TOKENIZER_LIB OpenNMTTokenizer REQUIRED HINTS ${OPENNMT_TOKENIZER_ROOT}/build)`
+(mettre build a la place de lib car **pas de dossier lib dans Tokeniser**)
+
+- Et enfin compiler:  
+mkdir build
+cd build
+cmake ..
+make
 
 # Mercredi 31/03/2021 
 Discussion avec M. Ballier:
