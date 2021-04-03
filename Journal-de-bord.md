@@ -1,9 +1,11 @@
-# Mercredi 02/04/2021 
-Répartition des tâches:
-- Paul ==> Fuzzymatch de systran
-- Pritie ==> cder
-- Yasmine: per
-- Huiting ==> recuperation csv global
+# Samedi 03/04/2021
+- Premiers tests du fuzzy de systran
+1. Compiler le corpus:  `/home/paul/Documents/proj_tansv/fuzzy-match-master/build/cli/src/FuzzyMatch-cli -c ref_sentence.txt`
+2. Executer:  /home/paul/Documents/proj_tansv/fuzzy-match-master/build/cli/src/FuzzyMatch-cli en -i ref_sentence.txt.fmi -a match -f 0.7 -N 4 -n 1 -P < hyp_sentence.txt
+
+
+
+# Vendredi 02/04/2021
 
 Paul- Compilation du projet Systran:
 - INSTALLER OpenNMT/Tokenizer: 
@@ -40,6 +42,15 @@ mkdir build
 cd build
 cmake ..
 make
+
+
+
+# Mercredi 31/03/2021 
+Répartition des tâches:
+- Paul ==> Fuzzymatch de systran
+- Pritie ==> cder
+- Yasmine: per
+- Huiting ==> recuperation csv global
 
 # Mercredi 31/03/2021 
 Discussion avec M. Ballier:
