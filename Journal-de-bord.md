@@ -2,7 +2,7 @@
 - Premiers tests du fuzzy de systran
 1. Compiler le corpus:  `FuzzyMatch-cli -c ref_sentence.txt`
 2. Executer:  `FuzzyMatch-cli en -i ref_sentence.txt.fmi -a match -f 0.7 -N 4 -n 1 -P < hyp_sentence.txt`
-
+- Pb avec nist ==> erreur (de div par 0) si phrases identiques dans ref et hyp
 
 
 # Vendredi 02/04/2021
