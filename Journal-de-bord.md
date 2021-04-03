@@ -1,7 +1,7 @@
 # Samedi 03/04/2021
 - Premiers tests du fuzzy de systran
-1. Compiler le corpus:  `/home/paul/Documents/proj_tansv/fuzzy-match-master/build/cli/src/FuzzyMatch-cli -c ref_sentence.txt`
-2. Executer:  /home/paul/Documents/proj_tansv/fuzzy-match-master/build/cli/src/FuzzyMatch-cli en -i ref_sentence.txt.fmi -a match -f 0.7 -N 4 -n 1 -P < hyp_sentence.txt
+1. Compiler le corpus:  `FuzzyMatch-cli -c ref_sentence.txt`
+2. Executer:  `FuzzyMatch-cli en -i ref_sentence.txt.fmi -a match -f 0.7 -N 4 -n 1 -P < hyp_sentence.txt`
 
 
 
