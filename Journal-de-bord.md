@@ -6,7 +6,7 @@ decrire performances temporelles pour le jeu de données du prof (multithreading
 vérifier scores, 
 - Nouvelles demandes: asya - regarde composantes sémantiques ( http://asiya.lsi.upc.edu/# ) ; characTER (https://github.com/rwth-i6/CharacTER )
 
-#Lundi 12/04/21 : Séminaire NMT
+# Lundi 12/04/21 : Séminaire NMT
 
 # Vendredi/Samedi 9-10/04/21
 - Implémentation du module d'import/export csv
