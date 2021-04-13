@@ -6,6 +6,7 @@
 2. décrire performances temporelles (multithreading ?) 
 
 - Nouvelles demandes: asya - regarde composantes sémantiques ( http://asiya.lsi.upc.edu/# ) ; characTER (https://github.com/rwth-i6/CharacTER )
+- discussion corpus d'entrainement specifique à un domaine avec scibert et medbert
 
 # Lundi 12/04/21 : Séminaire NMT
 
