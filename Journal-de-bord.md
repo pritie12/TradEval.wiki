@@ -27,7 +27,7 @@ Paul- Compilation du projet Systran:
  installer ICU: `sudo apt-get install -y icu-devtools`
 `git clone https://github.com/OpenNMT/Tokenizer` puis suivre instruction dans la section Compiling de https://github.com/OpenNMT/Tokenizer 
 **et faire un** `make install`
-- INSTALLER Boost: `sudo apt-get install libboost-all-dev`
+- INSTALLER Boost: `sudo apt-get install libboost-all-dev`<br>
 - INSTALLER GoogleTest (pour les tests juste): 
 `sudo apt-get install libgtest-dev`
 `cd /usr/src/googletest/googletest`
